@@ -1,0 +1,13 @@
+# macOS and Xcode local state
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+
+# Local build products and logs
+*.ipa
+*.dSYM.zip
+*.log
+*.tmp
+

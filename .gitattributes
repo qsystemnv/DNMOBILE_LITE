@@ -1,0 +1,4 @@
+# WINDEV static libraries are required by the generated Xcode project.
+# Store them with Git LFS because some files exceed GitHub's normal size limit.
+*.a filter=lfs diff=lfs merge=lfs -text
+

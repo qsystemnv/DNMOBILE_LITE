@@ -1,0 +1,43 @@
+# WINDEV 2026 - .gitignore
+# Posizionare questo file nella cartella principale del progetto,
+# accanto al file .WDP
+
+# File temporanei / backup
+*.tmp
+*.temp
+*.bak
+*.old
+*.log
+*.err
+~$*
+*.~*
+
+# Cartelle di output / compilazione
+Exe/
+EXE/
+Debug/
+Release/
+Temp/
+TEMP/
+Cache/
+CACHE/
+
+# File e cartelle locali IDE / sistema
+.vs/
+.idea/
+Thumbs.db
+Desktop.ini
+
+# File utente / locali che in genere non vanno versionati
+*.user
+*.suo
+
+# Database e dati locali: abilita queste esclusioni solo se NON vuoi
+# versionare i dati HFSQL nel repository.
+# *.fic
+# *.ndx
+# *.mmo
+# *.ftx
+
+# Non escludere i file sorgente WINDEV del progetto
+# (.WDP, .WDW, .WDC, .WDE, ecc.), perché normalmente devono essere versionati.

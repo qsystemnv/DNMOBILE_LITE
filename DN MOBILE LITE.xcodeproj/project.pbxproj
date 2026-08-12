@@ -1,0 +1,886 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		4F77FD1F8DAE862743B4962E /* AudioToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4CFDA1C099E55DBFC834E56F /* AudioToolbox.framework */; };
+		AE09CA8D49F8BDD35837449F /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0943E53F59D10D7B99802DF9 /* AVFoundation.framework */; };
+		33E3A465827CE4EB2EEDF339 /* MediaPlayer.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D442566AFD2AE8985EF8EB9F /* MediaPlayer.framework */; };
+		B7631FAEC3EC1FBF3A22E1EB /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 12434D9393E1C40A27834D95 /* QuartzCore.framework */; };
+		807EE1F464F4AAA05A6E3ADD /* CoreFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 37F531AA6BF8597843377B82 /* CoreFoundation.framework */; };
+		4EE2BD598614DAFFCF177A5C /* MapKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B247A454D047B6E2800D909B /* MapKit.framework */; };
+		04A402FC942671477DE6C4E9 /* WebKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E35A0FCD92E2A32387DD6501 /* WebKit.framework */; };
+		9975273D9E9BFFA413F42E5D /* CoreMedia.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9AED8EF287C0F30D3A4FD0C8 /* CoreMedia.framework */; };
+		BCFC608552208675860E76C1 /* CoreVideo.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CE08B71D59DD4161DD550EFC /* CoreVideo.framework */; };
+		0065D25163C1579A66D58186 /* AVKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7AE50F5A51DA5D967CD57BDE /* AVKit.framework */; };
+		49C1AC606C227183B2479DDF /* MessageUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3ED2663BA0FBA83DD91D9C38 /* MessageUI.framework */; };
+		D184AEE068FA35FD1B57CE6A /* Contacts.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8A1D9FD3E88D6EEFD6BD86CA /* Contacts.framework */; };
+		701947FC4255A37569E2B00C /* ContactsUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A4BAF4704391C1082DE9710D /* ContactsUI.framework */; };
+		D9A2B15AB2E396A2BA780F96 /* SystemConfiguration.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = ACB42B3CFDC832C6BE8FF1D0 /* SystemConfiguration.framework */; };
+		0855673F0C0CCE53C706BA03 /* EventKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 281A85CECFC35CEF3492BDDE /* EventKit.framework */; };
+		FAAF19C4E244F805F9384B03 /* EventKitUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 104EE88F0D843F6E4A4EBB81 /* EventKitUI.framework */; };
+		3ACC2AC2B112945E0592A264 /* CoreBluetooth.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 12E087979870BF08E2890D8B /* CoreBluetooth.framework */; };
+		5CEDD9021DDF77A9AEA75CD5 /* PDFKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3326B3BA15B144BF13AE71CE /* PDFKit.framework */; };
+		7444840D036AF90A6EF85D00 /* Accounts.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 792F789735B41EC17846287E /* Accounts.framework */; };
+		CFDA80600DFB73825BDD4C9E /* Social.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E6EE861B00FBDB6695E6F0CD /* Social.framework */; };
+		5DD2C83FFFC79C3999A15147 /* SafariServices.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9D98C6A54E890ECF20C41184 /* SafariServices.framework */; };
+		2B8B6D78B0C475561F2635F8 /* CoreImage.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 971296D3F5AEE0CFD255EC27 /* CoreImage.framework */; };
+		55037BBE2A4AD56DBA15B184 /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 710773194BF790C7C7C69306 /* CoreGraphics.framework */; };
+		C2C7A044334AAC949D6A2177 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C60840084848B0BF4526E2AC /* Foundation.framework */; };
+		221017A4DA564BAACAE12D07 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 02B48EE49B51F667C66F9818 /* UIKit.framework */; };
+		FA2EC3425A829E6D6DC3EEBF /* ImageIO.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E2B3B0DD55D446D92E729FE8 /* ImageIO.framework */; };
+		ADA93DBE1A209769B7DA594C /* CoreServices.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = EF27ABF2322C8016CC3AAF08 /* CoreServices.framework */; };
+		9784271080E6A398E68430F3 /* CoreText.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8ACFA846266EEF34CBFD7405 /* CoreText.framework */; };
+		FB2DF8B4CA99491EC1E1980A /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5BF57CC07A75A19C2BD9A42C /* Security.framework */; };
+		7C4C7BC4646DE687E2084326 /* CoreLocation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 74BB3DD9B27B8071B7233088 /* CoreLocation.framework */; };
+		15051BC70B061B0D21AB05FF /* CoreMotion.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4EBBA2B15959064B6A903255 /* CoreMotion.framework */; };
+		C42CDF197694F5A426A6369A /* CoreTelephony.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 940F9D3BCEBC801CBC335D45 /* CoreTelephony.framework */; };
+		FA4503B69BFD215D45CE4FC3 /* LocalAuthentication.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D3AC5A7A8C0E3D0A7BEFDAFE /* LocalAuthentication.framework */; };
+		0099B0EC990A8674DE315401 /* VisionKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4C68B0E13D99EED5E1BDCA7C /* VisionKit.framework */; };
+		9AAFA8BD840E13AAF69BAD5E /* QuickLook.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 548DCBD7414A4629043C6995 /* QuickLook.framework */; };
+		BD10E16F4B4DFEB314081C2E /* libiconv.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = AB7825E9AE6C766BFA331C83 /* libiconv.tbd */; };
+		539E8398420D8AE3452995E0 /* UniformTypeIdentifiers.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 360759600AB289E0054108C7 /* UniformTypeIdentifiers.framework */; };
+		C671A6AFE3C1A416FEFA81AE /* libwd310vm.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8599F4196EA32DB8D5FC2375 /* libwd310vm.xcframework */; };
+		FF25D6B928B4CBB2D74C9F97 /* libwd310obj.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = C4DF6C43A0B9C2C9EB176F1A /* libwd310obj.xcframework */; };
+		064EF04D199F5FB5001C3C21 /* libwd310mat.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 939FFA758832254EE424A046 /* libwd310mat.xcframework */; };
+		1004A707A42DA7E2BA5B4136 /* libwd310xml.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1BEF1894F88DF2DA18924612 /* libwd310xml.xcframework */; };
+		1D120E3646AE15AEAFA4314C /* libwd310rtf.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 288AFA5F958E18DF4FF01D66 /* libwd310rtf.xcframework */; };
+		59F47A5FFBE3A12C599FF2C6 /* libwd310hf.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 633EA50C7CDBD9D7B2848D9A /* libwd310hf.xcframework */; };
+		358573B2E635EDE2F547FBF8 /* libwd310std.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = EA046DCE0229D02015C487FF /* libwd310std.xcframework */; };
+		55A52394CDFDE4BAAA54FEFE /* libwd310prn.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = C051E35EEF810DB74EA69978 /* libwd310prn.xcframework */; };
+		FC8E26624500C6D883A8F087 /* libwd310com.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 99638CD8FFE00F57FDD9C6D4 /* libwd310com.xcframework */; };
+		BAE3AA9520DE9AD167AB5EB9 /* libwd310cpl.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6827A10DACDFDDE331703A6C /* libwd310cpl.xcframework */; };
+		B7A9A7B5690EAFDFB6D32DA3 /* libwd310sql.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 013C028C6C2B44B8EB3F148A /* libwd310sql.xcframework */; };
+		B3AB58A554CADCE946C7C1B1 /* libwd310html.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0942286CC70323E057611A21 /* libwd310html.xcframework */; };
+		B188DED0DEC41DD47582A3B7 /* libwd310pdf.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1E9537FFD9E4976F14AE0BAC /* libwd310pdf.xcframework */; };
+		36BA23DF2A14AD33B93A1B82 /* libwd310zip.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73B211A8F88EF40B7E3914B6 /* libwd310zip.xcframework */; };
+		67D84A4393BCBA2CB11D63D7 /* libwd310xls.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6CA70AEE732F70A7196D8951 /* libwd310xls.xcframework */; };
+		EB49EA02FAAD8EB7BF553963 /* libwd310uni.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4A0652DA10DB9F7D66969276 /* libwd310uni.xcframework */; };
+		2FC68377C2A17CD8234EF230 /* libwd310ggl.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = C132500B385EFF5A61677805 /* libwd310ggl.xcframework */; };
+		8B54DF57C23053A1AF60B3A8 /* libwd310pnt.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 78BECEBD321A388FC6650908 /* libwd310pnt.xcframework */; };
+		4691BB413FC6C0247E11F4A0 /* libwd310core.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 611E2DC9D35F51D549B9F890 /* libwd310core.xcframework */; };
+		ECCAD18D3458827B725E0EC1 /* libwd310device.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 437DFB4479DBBC98104CE2F6 /* libwd310device.xcframework */; };
+		A7266357498645BA700A74CF /* libwd310mdl.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = EB0D282B0F2E6DB5D3A2BF1A /* libwd310mdl.xcframework */; };
+		8CA55219824FFFEEDB5EBFD6 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = DB4C8465A831993DC4462CA5 /* main.m */; };
+		C6271D6030DE964FED6E411D /* WDSwift.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E1D0EF246BE4E737DD82632 /* WDSwift.swift */; };
+		C3A2F83C8DCBBDE5C28E4404 /* WDAppDelegate.mm in Sources */ = {isa = PBXBuildFile; fileRef = D5885F0A0F985AC1242B2FA2 /* WDAppDelegate.mm */; };
+		A9A0307E028D63F5E55F0112 /* iOS_looper_delete_button.png in Resources */ = {isa = PBXBuildFile; fileRef = 26F55FD2318DEFCB0C8912A2 /* iOS_looper_delete_button.png */; };
+		984A036CCB5BDE65CB534F8C /* Fonts in Resources */ = {isa = PBXBuildFile; fileRef = 96EB0CE5E1A3972D66D45863 /* Fonts */; };
+		7A8E420CFDA6E0BC8D6B633D /* A@dpi1x.png in Resources */ = {isa = PBXBuildFile; fileRef = C82A68E32BA60CCD37E951BA /* A@dpi1x.png */; };
+		387DD9F472A41FA3809F1CBB /* BlackStellar_Radio@dpi1x.png in Resources */ = {isa = PBXBuildFile; fileRef = 0BD79A48D55951763C977869 /* BlackStellar_Radio@dpi1x.png */; };
+		1EF354FCE1F9BDD505664F7B /* DN-MOBILE-ICO_SFONDOW.png in Resources */ = {isa = PBXBuildFile; fileRef = B2F01EEF34C9F1CCE34B8548 /* DN-MOBILE-ICO_SFONDOW.png */; };
+		249384248AF84F0DC5C59CE7 /* Templates in Resources */ = {isa = PBXBuildFile; fileRef = 4BD4746790DC4325A75E98CF /* Templates */; };
+		1DA29A7C3F8843AAD85E5177 /* A@dpi1_5x.png in Resources */ = {isa = PBXBuildFile; fileRef = D843882717B07FC53ED25F1A /* A@dpi1_5x.png */; };
+		BEA6178ECB09E934773BADCF /* A@dpi2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 7D38B17F57B94229EAF4B4CD /* A@dpi2x.png */; };
+		2349F9DAA5E9F02487E8984B /* A@dpi3x.png in Resources */ = {isa = PBXBuildFile; fileRef = A27AE04D7873A7F9B3CC9BF0 /* A@dpi3x.png */; };
+		AA68C609D572083DF828CAA9 /* A@dpi4x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9DE519AE91220AAAE3D4306A /* A@dpi4x.png */; };
+		7C062BC239E6AB12DBDDC317 /* BlackStellar_Radio@dpi1_5x.png in Resources */ = {isa = PBXBuildFile; fileRef = 68E9A5D8EDD9AC6EE0279E03 /* BlackStellar_Radio@dpi1_5x.png */; };
+		BD15F1BD1A293DE766124C58 /* BlackStellar_Radio@dpi2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 223A7EE847EAAA181EB48831 /* BlackStellar_Radio@dpi2x.png */; };
+		78BEE5DC6DB210DC80E3DE4D /* BlackStellar_Radio@dpi3x.png in Resources */ = {isa = PBXBuildFile; fileRef = FAD1EE80561994BDE479F69E /* BlackStellar_Radio@dpi3x.png */; };
+		C1FCA76F32F487E8BDA7D93B /* BlackStellar_Radio@dpi4x.png in Resources */ = {isa = PBXBuildFile; fileRef = 51DB1F6D4C5E95E63AA44183 /* BlackStellar_Radio@dpi4x.png */; };
+		4DA936DBD9F8DE5A81E67F9D /* DNMOBILELITEW.png in Resources */ = {isa = PBXBuildFile; fileRef = 2CEB5DC8B9694A4887064EF0 /* DNMOBILELITEW.png */; };
+		FB958CDA8330497374284349 /* double-arrows_left.png in Resources */ = {isa = PBXBuildFile; fileRef = 7A6E8C5FD72930B3A0D13FAE /* double-arrows_left.png */; };
+		F22C1BA4AA6A1A4FA201F4E0 /* double-arrows_right.png in Resources */ = {isa = PBXBuildFile; fileRef = D995FA5077A67C23D206F6D1 /* double-arrows_right.png */; };
+		2D887FA14AC1767EC1043A1D /* INFO@dpi1x.png in Resources */ = {isa = PBXBuildFile; fileRef = EF9F9BEBA420FD13F697D650 /* INFO@dpi1x.png */; };
+		1A34CBB985F9DA420600B9A2 /* INFO@dpi1_5x.png in Resources */ = {isa = PBXBuildFile; fileRef = C5B38F35812EE80FEA20E81F /* INFO@dpi1_5x.png */; };
+		487583F753589CB7225E7048 /* INFO@dpi2x.png in Resources */ = {isa = PBXBuildFile; fileRef = F2730EB07C0DEF13532E0E65 /* INFO@dpi2x.png */; };
+		4AA985AE1EB5C301042FF56E /* INFO@dpi3x.png in Resources */ = {isa = PBXBuildFile; fileRef = 16F2F1FFE5726CE3222281BF /* INFO@dpi3x.png */; };
+		CCEDE82944D1D0C92AFA6AC1 /* INFO@dpi4x.png in Resources */ = {isa = PBXBuildFile; fileRef = 66CCE3CB116AD849A48C4431 /* INFO@dpi4x.png */; };
+		D81F899BC303A6314D7B31E1 /* BlackStellar_Edt@dpi1x.png in Resources */ = {isa = PBXBuildFile; fileRef = 0B4A5281F964ACD9091D5ADB /* BlackStellar_Edt@dpi1x.png */; };
+		2FF10E330A5D5CC60AAF7947 /* BlackStellar_Edt@dpi1_5x.png in Resources */ = {isa = PBXBuildFile; fileRef = C51353A30AEA2A903E695B6A /* BlackStellar_Edt@dpi1_5x.png */; };
+		222B2FA5A2B845E9E4100A56 /* BlackStellar_Edt@dpi2x.png in Resources */ = {isa = PBXBuildFile; fileRef = D55BDDB7A92257E4F0A3EC28 /* BlackStellar_Edt@dpi2x.png */; };
+		BD2B33CFC6778491871035D4 /* BlackStellar_Edt@dpi3x.png in Resources */ = {isa = PBXBuildFile; fileRef = E3A69B8DAC5683C200288B05 /* BlackStellar_Edt@dpi3x.png */; };
+		38CAB5A5365533202F7EFBC3 /* BlackStellar_Edt@dpi4x.png in Resources */ = {isa = PBXBuildFile; fileRef = 1849183692EFE84B5F7A551B /* BlackStellar_Edt@dpi4x.png */; };
+		2D166D07A25B809182FFC997 /* SEARCH@dpi1x.png in Resources */ = {isa = PBXBuildFile; fileRef = 7E5EDA0BFE93F07FB66080BD /* SEARCH@dpi1x.png */; };
+		57E544BB4FDF522C94914F20 /* SEARCH@dpi1_5x.png in Resources */ = {isa = PBXBuildFile; fileRef = DE9C3D688CB16385B55F842B /* SEARCH@dpi1_5x.png */; };
+		B07D4D298F84ACECDB8B6139 /* SEARCH@dpi2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 495C52FB9772263A87B44FCE /* SEARCH@dpi2x.png */; };
+		31A977CF4ACF2E6DB38C443A /* SEARCH@dpi3x.png in Resources */ = {isa = PBXBuildFile; fileRef = 6814F462E0CC9B5D95A035A5 /* SEARCH@dpi3x.png */; };
+		7A810261DB1F7A2E086F6B11 /* SEARCH@dpi4x.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DD3BC457755F18ACF179267 /* SEARCH@dpi4x.png */; };
+		2FA3A1DB7DFCA964F1C661EA /* BlackStellar_Btn_Std@dpi1x.png in Resources */ = {isa = PBXBuildFile; fileRef = 7321C93233798E813D398B9B /* BlackStellar_Btn_Std@dpi1x.png */; };
+		620098ABA36144A8435A12D8 /* LOCK@dpi1x.png in Resources */ = {isa = PBXBuildFile; fileRef = AFA71D96F734E107C43AC316 /* LOCK@dpi1x.png */; };
+		F7B5095FFF0CC206C5B885EE /* BlackStellar_Btn_Std@dpi1_5x.png in Resources */ = {isa = PBXBuildFile; fileRef = 844D8F7EF6C0C108ED62CA7C /* BlackStellar_Btn_Std@dpi1_5x.png */; };
+		D9EF757CA3D7A33E272308E5 /* BlackStellar_Btn_Std@dpi2x.png in Resources */ = {isa = PBXBuildFile; fileRef = C909E057A7A2DD4B83044537 /* BlackStellar_Btn_Std@dpi2x.png */; };
+		544ACC77E2B900A78921F402 /* BlackStellar_Btn_Std@dpi3x.png in Resources */ = {isa = PBXBuildFile; fileRef = 43DD4D449441BAC3CC180163 /* BlackStellar_Btn_Std@dpi3x.png */; };
+		CCE1B139694083ABFC8BF441 /* BlackStellar_Btn_Std@dpi4x.png in Resources */ = {isa = PBXBuildFile; fileRef = 2C8A90841B3D93715ACB81B7 /* BlackStellar_Btn_Std@dpi4x.png */; };
+		0735C71B146BF45D2AE88A39 /* LOCK@dpi1_5x.png in Resources */ = {isa = PBXBuildFile; fileRef = 5DD9D9C7BC7349DB35D8C9C8 /* LOCK@dpi1_5x.png */; };
+		C8B48155BC11DF00432A785D /* LOCK@dpi2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 255FC2C7FADC7594578F2196 /* LOCK@dpi2x.png */; };
+		2762751646229A8B5165BBE1 /* LOCK@dpi3x.png in Resources */ = {isa = PBXBuildFile; fileRef = DEB540985389580E8E66FFD1 /* LOCK@dpi3x.png */; };
+		1FB2E51BFD621C522C45968F /* LOCK@dpi4x.png in Resources */ = {isa = PBXBuildFile; fileRef = 3F999E58FFE15571750F3FE0 /* LOCK@dpi4x.png */; };
+		394C665EB740F71B43647F09 /* phone_material@dpi1x.png in Resources */ = {isa = PBXBuildFile; fileRef = 550A0F1D5AB57F5C85ED47D0 /* phone_material@dpi1x.png */; };
+		23AACF57DABB63AC7FA8A93F /* phone_material@dpi1_5x.png in Resources */ = {isa = PBXBuildFile; fileRef = EDDDCCC788072514E58AC019 /* phone_material@dpi1_5x.png */; };
+		27502E6D8F72217CC6E2C022 /* phone_material@dpi2x.png in Resources */ = {isa = PBXBuildFile; fileRef = E7659466514B2044811625CC /* phone_material@dpi2x.png */; };
+		FE162CFE35964E90B187F884 /* phone_material@dpi3x.png in Resources */ = {isa = PBXBuildFile; fileRef = E0E9FF949B58F7A470533D3D /* phone_material@dpi3x.png */; };
+		285972DE46F985B0B253886F /* phone_material@dpi4x.png in Resources */ = {isa = PBXBuildFile; fileRef = A1C3C27A9DED90C089CFB217 /* phone_material@dpi4x.png */; };
+		7980D9A431D26838B83CBD24 /* close@dpi1x.png in Resources */ = {isa = PBXBuildFile; fileRef = E4E6B00C401E9DFF4C9C95A3 /* close@dpi1x.png */; };
+		689D23D59218B3DC2C52AD7B /* Material Design Blue 2_Break.png in Resources */ = {isa = PBXBuildFile; fileRef = 16B995AC0684A05EA29AD202 /* Material Design Blue 2_Break.png */; };
+		6BB3126C02203D01E223BFC2 /* Material Design Blue 2_Break_Pict@dpi1x.png in Resources */ = {isa = PBXBuildFile; fileRef = D510293E8C1814B2BD8CBD56 /* Material Design Blue 2_Break_Pict@dpi1x.png */; };
+		DB39D2304F5FF56055B1B1EF /* Material Design Blue 2_Edt@dpi1x.png in Resources */ = {isa = PBXBuildFile; fileRef = 3120C65E97DFC33BFA0743FF /* Material Design Blue 2_Edt@dpi1x.png */; };
+		537A5F32DC1AFC92014C54E8 /* Material Design Blue 2_Rollover@dpi1x.png in Resources */ = {isa = PBXBuildFile; fileRef = 1A8E51602BE8C0EF3C3E83E2 /* Material Design Blue 2_Rollover@dpi1x.png */; };
+		77CF8FDC4F67648DEB2F9E3B /* close@dpi1_5x.png in Resources */ = {isa = PBXBuildFile; fileRef = E80FD340B446A3D72E2EE792 /* close@dpi1_5x.png */; };
+		6B772F45DD8994082567A601 /* close@dpi2x.png in Resources */ = {isa = PBXBuildFile; fileRef = E7732AF785D09FD9AB183906 /* close@dpi2x.png */; };
+		A3B01CC85227A80686003972 /* close@dpi3x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9182DE4078F395544B9F2B91 /* close@dpi3x.png */; };
+		27C7A6D3F3A293A7E42B6622 /* close@dpi4x.png in Resources */ = {isa = PBXBuildFile; fileRef = FE2D0B4BBFF96F40B95B9F33 /* close@dpi4x.png */; };
+		81058BD06AB1299A6F9A691B /* Material Design Blue 2_Break_Pict@dpi1_5x.png in Resources */ = {isa = PBXBuildFile; fileRef = E6BF535EF293AE2F83A5D4B0 /* Material Design Blue 2_Break_Pict@dpi1_5x.png */; };
+		70305E36F7D9E375553DBC2C /* Material Design Blue 2_Break_Pict@dpi2x.png in Resources */ = {isa = PBXBuildFile; fileRef = EC758CB33EC169C6D7A275E0 /* Material Design Blue 2_Break_Pict@dpi2x.png */; };
+		AC755A66CBB3979BA213D930 /* Material Design Blue 2_Break_Pict@dpi3x.png in Resources */ = {isa = PBXBuildFile; fileRef = 3022C8A49E3D05F801D552D0 /* Material Design Blue 2_Break_Pict@dpi3x.png */; };
+		C236DD23BA578A17171E9619 /* Material Design Blue 2_Break_Pict@dpi4x.png in Resources */ = {isa = PBXBuildFile; fileRef = 639467AEB82C58AF1E7F13C8 /* Material Design Blue 2_Break_Pict@dpi4x.png */; };
+		17B5AED588602E4B12A719DF /* Material Design Blue 2_Edt@dpi1_5x.png in Resources */ = {isa = PBXBuildFile; fileRef = FF49D31121A062122F620990 /* Material Design Blue 2_Edt@dpi1_5x.png */; };
+		974520DFB5001C23845B9502 /* Material Design Blue 2_Edt@dpi2x.png in Resources */ = {isa = PBXBuildFile; fileRef = E2A4185208699BF515579786 /* Material Design Blue 2_Edt@dpi2x.png */; };
+		9E7154B73D82FE6EA60E0D69 /* Material Design Blue 2_Edt@dpi3x.png in Resources */ = {isa = PBXBuildFile; fileRef = A7C97A0C3CB02139B5154466 /* Material Design Blue 2_Edt@dpi3x.png */; };
+		B7043D41DDB0B66B25BFC1B9 /* Material Design Blue 2_Edt@dpi4x.png in Resources */ = {isa = PBXBuildFile; fileRef = 55BCDF063B6750973BF66ADD /* Material Design Blue 2_Edt@dpi4x.png */; };
+		A749E89022807FF2995FAF21 /* Material Design Blue 2_Rollover@dpi1_5x.png in Resources */ = {isa = PBXBuildFile; fileRef = 290C170BDDF0C3C8A36EAE70 /* Material Design Blue 2_Rollover@dpi1_5x.png */; };
+		B1DD1EC6EA5ECF8AE215C52A /* Material Design Blue 2_Rollover@dpi2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 62C10770B877FB234C9623C6 /* Material Design Blue 2_Rollover@dpi2x.png */; };
+		5D1F5EC3A3E6CC3264EDD42A /* Material Design Blue 2_Rollover@dpi3x.png in Resources */ = {isa = PBXBuildFile; fileRef = 8D8288EBABD0B2DE1504A490 /* Material Design Blue 2_Rollover@dpi3x.png */; };
+		C1D22949C2DFEFC9073BAA21 /* Material Design Blue 2_Rollover@dpi4x.png in Resources */ = {isa = PBXBuildFile; fileRef = 7A9B29CFFA81FF6DFDDA669F /* Material Design Blue 2_Rollover@dpi4x.png */; };
+		2557DBD9475BAC0F9739CDE4 /* ADD@dpi1x.png in Resources */ = {isa = PBXBuildFile; fileRef = 63F5DDF9302526D5BED197E9 /* ADD@dpi1x.png */; };
+		A6F57324292107EED4AB03E6 /* EDIT@dpi1x.png in Resources */ = {isa = PBXBuildFile; fileRef = F5D8A7940518EBE1B6D41F1F /* EDIT@dpi1x.png */; };
+		EE18FDC01AD7B02813CBFD98 /* ADD@dpi1_5x.png in Resources */ = {isa = PBXBuildFile; fileRef = DA977D0E9F2905CAC1B140D3 /* ADD@dpi1_5x.png */; };
+		AA1837C09201EC52330A0F3C /* ADD@dpi2x.png in Resources */ = {isa = PBXBuildFile; fileRef = D73F38B7C1F2F0CC97E0E23B /* ADD@dpi2x.png */; };
+		04EAA73BAB66023D6026E240 /* ADD@dpi3x.png in Resources */ = {isa = PBXBuildFile; fileRef = 2E39378330357706AE08DDE9 /* ADD@dpi3x.png */; };
+		8DC584F0210FDF0C145358EC /* ADD@dpi4x.png in Resources */ = {isa = PBXBuildFile; fileRef = E1094BCB05A4AD33AEE66943 /* ADD@dpi4x.png */; };
+		DCC239A6BA8A801571246A1B /* EDIT@dpi1_5x.png in Resources */ = {isa = PBXBuildFile; fileRef = 11DE7C4141F1869A1712B766 /* EDIT@dpi1_5x.png */; };
+		0550D0E039B78F3B093578A6 /* EDIT@dpi2x.png in Resources */ = {isa = PBXBuildFile; fileRef = C4348DB700C13638692CAE61 /* EDIT@dpi2x.png */; };
+		F7136E4758BA1A65F7BF6C38 /* EDIT@dpi3x.png in Resources */ = {isa = PBXBuildFile; fileRef = CD0631A5E62590BFE52DEB4D /* EDIT@dpi3x.png */; };
+		6DDCFBC278F0DE8D6A3523BB /* EDIT@dpi4x.png in Resources */ = {isa = PBXBuildFile; fileRef = BB4A883071E923BB01AB645C /* EDIT@dpi4x.png */; };
+		EDF732DE11D3D884A5533DD2 /* WMFAA in Resources */ = {isa = PBXBuildFile; fileRef = 4F6AF0859544B2B4397F01B1 /* WMFAA */; };
+		9C55808D9A3292E3C067B3AE /* button.gif in Resources */ = {isa = PBXBuildFile; fileRef = 8DAB1A668DB90912EFD6DA90 /* button.gif */; };
+		46B0B568051B18FFEC922D6C /* UI in Resources */ = {isa = PBXBuildFile; fileRef = FE107707CD6C2C8364D8279B /* UI */; };
+		06EBE88CDFF93E54C3C6FDA0 /* DN MOBILE LITE.wil in Resources */ = {isa = PBXBuildFile; fileRef = 3F6804ADDB0D820773F7CDF3 /* DN MOBILE LITE.wil */; };
+		0688549D8FD9CF203DEFF756 /* WDInfo.plist in Resources */ = {isa = PBXBuildFile; fileRef = 036EABFBFCC25570AE2CC0A6 /* WDInfo.plist */; };
+		8B85E5F95EF2531AF627E227 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 15932C3108054E60C5E161AB /* PrivacyInfo.xcprivacy */; };
+		341ADE67FB9A6A37199FF121 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2B7E0B54EEAD0FD09C64829B /* Images.xcassets */; };
+		7F443E3EE5DE894F4CE2D972 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = F653D8E60B843F7E1BF78DCF /* LaunchScreen.storyboard */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		4CFDA1C099E55DBFC834E56F /* AudioToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AudioToolbox.framework; path = "System/Library/Frameworks/AudioToolbox.framework"; sourceTree = SDKROOT; };
+		0943E53F59D10D7B99802DF9 /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = "System/Library/Frameworks/AVFoundation.framework"; sourceTree = SDKROOT; };
+		D442566AFD2AE8985EF8EB9F /* MediaPlayer.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MediaPlayer.framework; path = "System/Library/Frameworks/MediaPlayer.framework"; sourceTree = SDKROOT; };
+		12434D9393E1C40A27834D95 /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = "System/Library/Frameworks/QuartzCore.framework"; sourceTree = SDKROOT; };
+		37F531AA6BF8597843377B82 /* CoreFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreFoundation.framework; path = "System/Library/Frameworks/CoreFoundation.framework"; sourceTree = SDKROOT; };
+		B247A454D047B6E2800D909B /* MapKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MapKit.framework; path = "System/Library/Frameworks/MapKit.framework"; sourceTree = SDKROOT; };
+		E35A0FCD92E2A32387DD6501 /* WebKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WebKit.framework; path = "System/Library/Frameworks/WebKit.framework"; sourceTree = SDKROOT; };
+		9AED8EF287C0F30D3A4FD0C8 /* CoreMedia.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreMedia.framework; path = "System/Library/Frameworks/CoreMedia.framework"; sourceTree = SDKROOT; };
+		CE08B71D59DD4161DD550EFC /* CoreVideo.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreVideo.framework; path = "System/Library/Frameworks/CoreVideo.framework"; sourceTree = SDKROOT; };
+		7AE50F5A51DA5D967CD57BDE /* AVKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVKit.framework; path = "System/Library/Frameworks/AVKit.framework"; sourceTree = SDKROOT; };
+		3ED2663BA0FBA83DD91D9C38 /* MessageUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MessageUI.framework; path = "System/Library/Frameworks/MessageUI.framework"; sourceTree = SDKROOT; };
+		8A1D9FD3E88D6EEFD6BD86CA /* Contacts.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Contacts.framework; path = "System/Library/Frameworks/Contacts.framework"; sourceTree = SDKROOT; };
+		A4BAF4704391C1082DE9710D /* ContactsUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ContactsUI.framework; path = "System/Library/Frameworks/ContactsUI.framework"; sourceTree = SDKROOT; };
+		ACB42B3CFDC832C6BE8FF1D0 /* SystemConfiguration.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SystemConfiguration.framework; path = "System/Library/Frameworks/SystemConfiguration.framework"; sourceTree = SDKROOT; };
+		281A85CECFC35CEF3492BDDE /* EventKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = EventKit.framework; path = "System/Library/Frameworks/EventKit.framework"; sourceTree = SDKROOT; };
+		104EE88F0D843F6E4A4EBB81 /* EventKitUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = EventKitUI.framework; path = "System/Library/Frameworks/EventKitUI.framework"; sourceTree = SDKROOT; };
+		12E087979870BF08E2890D8B /* CoreBluetooth.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreBluetooth.framework; path = "System/Library/Frameworks/CoreBluetooth.framework"; sourceTree = SDKROOT; };
+		3326B3BA15B144BF13AE71CE /* PDFKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = PDFKit.framework; path = "System/Library/Frameworks/PDFKit.framework"; sourceTree = SDKROOT; };
+		792F789735B41EC17846287E /* Accounts.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Accounts.framework; path = "System/Library/Frameworks/Accounts.framework"; sourceTree = SDKROOT; };
+		E6EE861B00FBDB6695E6F0CD /* Social.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Social.framework; path = "System/Library/Frameworks/Social.framework"; sourceTree = SDKROOT; };
+		9D98C6A54E890ECF20C41184 /* SafariServices.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SafariServices.framework; path = "System/Library/Frameworks/SafariServices.framework"; sourceTree = SDKROOT; };
+		971296D3F5AEE0CFD255EC27 /* CoreImage.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreImage.framework; path = "System/Library/Frameworks/CoreImage.framework"; sourceTree = SDKROOT; };
+		710773194BF790C7C7C69306 /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = "System/Library/Frameworks/CoreGraphics.framework"; sourceTree = SDKROOT; };
+		C60840084848B0BF4526E2AC /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = "System/Library/Frameworks/Foundation.framework"; sourceTree = SDKROOT; };
+		02B48EE49B51F667C66F9818 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = "System/Library/Frameworks/UIKit.framework"; sourceTree = SDKROOT; };
+		E2B3B0DD55D446D92E729FE8 /* ImageIO.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ImageIO.framework; path = "System/Library/Frameworks/ImageIO.framework"; sourceTree = SDKROOT; };
+		EF27ABF2322C8016CC3AAF08 /* CoreServices.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreServices.framework; path = "System/Library/Frameworks/CoreServices.framework"; sourceTree = SDKROOT; };
+		8ACFA846266EEF34CBFD7405 /* CoreText.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreText.framework; path = "System/Library/Frameworks/CoreText.framework"; sourceTree = SDKROOT; };
+		5BF57CC07A75A19C2BD9A42C /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = "System/Library/Frameworks/Security.framework"; sourceTree = SDKROOT; };
+		74BB3DD9B27B8071B7233088 /* CoreLocation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreLocation.framework; path = "System/Library/Frameworks/CoreLocation.framework"; sourceTree = SDKROOT; };
+		4EBBA2B15959064B6A903255 /* CoreMotion.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreMotion.framework; path = "System/Library/Frameworks/CoreMotion.framework"; sourceTree = SDKROOT; };
+		940F9D3BCEBC801CBC335D45 /* CoreTelephony.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreTelephony.framework; path = "System/Library/Frameworks/CoreTelephony.framework"; sourceTree = SDKROOT; };
+		D3AC5A7A8C0E3D0A7BEFDAFE /* LocalAuthentication.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = LocalAuthentication.framework; path = "System/Library/Frameworks/LocalAuthentication.framework"; sourceTree = SDKROOT; };
+		4C68B0E13D99EED5E1BDCA7C /* VisionKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = VisionKit.framework; path = "System/Library/Frameworks/VisionKit.framework"; sourceTree = SDKROOT; };
+		548DCBD7414A4629043C6995 /* QuickLook.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuickLook.framework; path = "System/Library/Frameworks/QuickLook.framework"; sourceTree = SDKROOT; };
+		AB7825E9AE6C766BFA331C83 /* libiconv.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libiconv.tbd; path = "usr/lib/libiconv.tbd"; sourceTree = SDKROOT; };
+		360759600AB289E0054108C7 /* UniformTypeIdentifiers.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UniformTypeIdentifiers.framework; path = "System/Library/Frameworks/UniformTypeIdentifiers.framework"; sourceTree = SDKROOT; };
+		8599F4196EA32DB8D5FC2375 /* libwd310vm.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = libwd310vm.xcframework; path = "lib/libwd310vm.xcframework"; sourceTree = "<group>"; };
+		C4DF6C43A0B9C2C9EB176F1A /* libwd310obj.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = libwd310obj.xcframework; path = "lib/libwd310obj.xcframework"; sourceTree = "<group>"; };
+		939FFA758832254EE424A046 /* libwd310mat.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = libwd310mat.xcframework; path = "lib/libwd310mat.xcframework"; sourceTree = "<group>"; };
+		1BEF1894F88DF2DA18924612 /* libwd310xml.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = libwd310xml.xcframework; path = "lib/libwd310xml.xcframework"; sourceTree = "<group>"; };
+		288AFA5F958E18DF4FF01D66 /* libwd310rtf.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = libwd310rtf.xcframework; path = "lib/libwd310rtf.xcframework"; sourceTree = "<group>"; };
+		633EA50C7CDBD9D7B2848D9A /* libwd310hf.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = libwd310hf.xcframework; path = "lib/libwd310hf.xcframework"; sourceTree = "<group>"; };
+		EA046DCE0229D02015C487FF /* libwd310std.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = libwd310std.xcframework; path = "lib/libwd310std.xcframework"; sourceTree = "<group>"; };
+		C051E35EEF810DB74EA69978 /* libwd310prn.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = libwd310prn.xcframework; path = "lib/libwd310prn.xcframework"; sourceTree = "<group>"; };
+		99638CD8FFE00F57FDD9C6D4 /* libwd310com.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = libwd310com.xcframework; path = "lib/libwd310com.xcframework"; sourceTree = "<group>"; };
+		6827A10DACDFDDE331703A6C /* libwd310cpl.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = libwd310cpl.xcframework; path = "lib/libwd310cpl.xcframework"; sourceTree = "<group>"; };
+		013C028C6C2B44B8EB3F148A /* libwd310sql.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = libwd310sql.xcframework; path = "lib/libwd310sql.xcframework"; sourceTree = "<group>"; };
+		0942286CC70323E057611A21 /* libwd310html.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = libwd310html.xcframework; path = "lib/libwd310html.xcframework"; sourceTree = "<group>"; };
+		1E9537FFD9E4976F14AE0BAC /* libwd310pdf.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = libwd310pdf.xcframework; path = "lib/libwd310pdf.xcframework"; sourceTree = "<group>"; };
+		73B211A8F88EF40B7E3914B6 /* libwd310zip.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = libwd310zip.xcframework; path = "lib/libwd310zip.xcframework"; sourceTree = "<group>"; };
+		6CA70AEE732F70A7196D8951 /* libwd310xls.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = libwd310xls.xcframework; path = "lib/libwd310xls.xcframework"; sourceTree = "<group>"; };
+		4A0652DA10DB9F7D66969276 /* libwd310uni.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = libwd310uni.xcframework; path = "lib/libwd310uni.xcframework"; sourceTree = "<group>"; };
+		C132500B385EFF5A61677805 /* libwd310ggl.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = libwd310ggl.xcframework; path = "lib/libwd310ggl.xcframework"; sourceTree = "<group>"; };
+		78BECEBD321A388FC6650908 /* libwd310pnt.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = libwd310pnt.xcframework; path = "lib/libwd310pnt.xcframework"; sourceTree = "<group>"; };
+		611E2DC9D35F51D549B9F890 /* libwd310core.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = libwd310core.xcframework; path = "lib/libwd310core.xcframework"; sourceTree = "<group>"; };
+		437DFB4479DBBC98104CE2F6 /* libwd310device.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = libwd310device.xcframework; path = "lib/libwd310device.xcframework"; sourceTree = "<group>"; };
+		EB0D282B0F2E6DB5D3A2BF1A /* libwd310mdl.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = libwd310mdl.xcframework; path = "lib/libwd310mdl.xcframework"; sourceTree = "<group>"; };
+		DB4C8465A831993DC4462CA5 /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		CE617C0BCE91E1D88B12A14F /* WDAppDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WDAppDelegate.h; sourceTree = "<group>"; };
+		2FA1395EFBE5007A20BAE3DA /* DN MOBILE LITE-Bridging-Header.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "DN MOBILE LITE-Bridging-Header.h"; sourceTree = "<group>"; };
+		2E1D0EF246BE4E737DD82632 /* WDSwift.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = WDSwift.swift; sourceTree = "<group>"; };
+		D5885F0A0F985AC1242B2FA2 /* WDAppDelegate.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; path = WDAppDelegate.mm; sourceTree = "<group>"; };
+		C02C1ECCC9AB71195A90526E /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Info.plist; plistStructureDefinitionIdentifier = "com.apple.xcode.plist.structure-definition.iphone.info-plist"; sourceTree = "<group>"; };
+		7235F15BA30A0CD1D2E8F030 /* DN MOBILE LITE.entitlements */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.entitlements; path = "DN MOBILE LITE.entitlements"; sourceTree = "<group>"; };
+		26F55FD2318DEFCB0C8912A2 /* iOS_looper_delete_button.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = iOS_looper_delete_button.png; sourceTree = "<group>"; };
+		96EB0CE5E1A3972D66D45863 /* Fonts */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Fonts; sourceTree = "<group>"; };
+		C82A68E32BA60CCD37E951BA /* A@dpi1x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "A@dpi1x.png"; sourceTree = "<group>"; };
+		0BD79A48D55951763C977869 /* BlackStellar_Radio@dpi1x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "BlackStellar_Radio@dpi1x.png"; sourceTree = "<group>"; };
+		B2F01EEF34C9F1CCE34B8548 /* DN-MOBILE-ICO_SFONDOW.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "DN-MOBILE-ICO_SFONDOW.png"; sourceTree = "<group>"; };
+		4BD4746790DC4325A75E98CF /* Templates */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Templates; sourceTree = "<group>"; };
+		D843882717B07FC53ED25F1A /* A@dpi1_5x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "A@dpi1_5x.png"; sourceTree = "<group>"; };
+		7D38B17F57B94229EAF4B4CD /* A@dpi2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "A@dpi2x.png"; sourceTree = "<group>"; };
+		A27AE04D7873A7F9B3CC9BF0 /* A@dpi3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "A@dpi3x.png"; sourceTree = "<group>"; };
+		9DE519AE91220AAAE3D4306A /* A@dpi4x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "A@dpi4x.png"; sourceTree = "<group>"; };
+		68E9A5D8EDD9AC6EE0279E03 /* BlackStellar_Radio@dpi1_5x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "BlackStellar_Radio@dpi1_5x.png"; sourceTree = "<group>"; };
+		223A7EE847EAAA181EB48831 /* BlackStellar_Radio@dpi2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "BlackStellar_Radio@dpi2x.png"; sourceTree = "<group>"; };
+		FAD1EE80561994BDE479F69E /* BlackStellar_Radio@dpi3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "BlackStellar_Radio@dpi3x.png"; sourceTree = "<group>"; };
+		51DB1F6D4C5E95E63AA44183 /* BlackStellar_Radio@dpi4x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "BlackStellar_Radio@dpi4x.png"; sourceTree = "<group>"; };
+		2CEB5DC8B9694A4887064EF0 /* DNMOBILELITEW.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = DNMOBILELITEW.png; sourceTree = "<group>"; };
+		7A6E8C5FD72930B3A0D13FAE /* double-arrows_left.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "double-arrows_left.png"; sourceTree = "<group>"; };
+		D995FA5077A67C23D206F6D1 /* double-arrows_right.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "double-arrows_right.png"; sourceTree = "<group>"; };
+		EF9F9BEBA420FD13F697D650 /* INFO@dpi1x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "INFO@dpi1x.png"; sourceTree = "<group>"; };
+		C5B38F35812EE80FEA20E81F /* INFO@dpi1_5x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "INFO@dpi1_5x.png"; sourceTree = "<group>"; };
+		F2730EB07C0DEF13532E0E65 /* INFO@dpi2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "INFO@dpi2x.png"; sourceTree = "<group>"; };
+		16F2F1FFE5726CE3222281BF /* INFO@dpi3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "INFO@dpi3x.png"; sourceTree = "<group>"; };
+		66CCE3CB116AD849A48C4431 /* INFO@dpi4x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "INFO@dpi4x.png"; sourceTree = "<group>"; };
+		0B4A5281F964ACD9091D5ADB /* BlackStellar_Edt@dpi1x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "BlackStellar_Edt@dpi1x.png"; sourceTree = "<group>"; };
+		C51353A30AEA2A903E695B6A /* BlackStellar_Edt@dpi1_5x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "BlackStellar_Edt@dpi1_5x.png"; sourceTree = "<group>"; };
+		D55BDDB7A92257E4F0A3EC28 /* BlackStellar_Edt@dpi2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "BlackStellar_Edt@dpi2x.png"; sourceTree = "<group>"; };
+		E3A69B8DAC5683C200288B05 /* BlackStellar_Edt@dpi3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "BlackStellar_Edt@dpi3x.png"; sourceTree = "<group>"; };
+		1849183692EFE84B5F7A551B /* BlackStellar_Edt@dpi4x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "BlackStellar_Edt@dpi4x.png"; sourceTree = "<group>"; };
+		7E5EDA0BFE93F07FB66080BD /* SEARCH@dpi1x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "SEARCH@dpi1x.png"; sourceTree = "<group>"; };
+		DE9C3D688CB16385B55F842B /* SEARCH@dpi1_5x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "SEARCH@dpi1_5x.png"; sourceTree = "<group>"; };
+		495C52FB9772263A87B44FCE /* SEARCH@dpi2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "SEARCH@dpi2x.png"; sourceTree = "<group>"; };
+		6814F462E0CC9B5D95A035A5 /* SEARCH@dpi3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "SEARCH@dpi3x.png"; sourceTree = "<group>"; };
+		7DD3BC457755F18ACF179267 /* SEARCH@dpi4x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "SEARCH@dpi4x.png"; sourceTree = "<group>"; };
+		7321C93233798E813D398B9B /* BlackStellar_Btn_Std@dpi1x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "BlackStellar_Btn_Std@dpi1x.png"; sourceTree = "<group>"; };
+		AFA71D96F734E107C43AC316 /* LOCK@dpi1x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "LOCK@dpi1x.png"; sourceTree = "<group>"; };
+		844D8F7EF6C0C108ED62CA7C /* BlackStellar_Btn_Std@dpi1_5x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "BlackStellar_Btn_Std@dpi1_5x.png"; sourceTree = "<group>"; };
+		C909E057A7A2DD4B83044537 /* BlackStellar_Btn_Std@dpi2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "BlackStellar_Btn_Std@dpi2x.png"; sourceTree = "<group>"; };
+		43DD4D449441BAC3CC180163 /* BlackStellar_Btn_Std@dpi3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "BlackStellar_Btn_Std@dpi3x.png"; sourceTree = "<group>"; };
+		2C8A90841B3D93715ACB81B7 /* BlackStellar_Btn_Std@dpi4x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "BlackStellar_Btn_Std@dpi4x.png"; sourceTree = "<group>"; };
+		5DD9D9C7BC7349DB35D8C9C8 /* LOCK@dpi1_5x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "LOCK@dpi1_5x.png"; sourceTree = "<group>"; };
+		255FC2C7FADC7594578F2196 /* LOCK@dpi2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "LOCK@dpi2x.png"; sourceTree = "<group>"; };
+		DEB540985389580E8E66FFD1 /* LOCK@dpi3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "LOCK@dpi3x.png"; sourceTree = "<group>"; };
+		3F999E58FFE15571750F3FE0 /* LOCK@dpi4x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "LOCK@dpi4x.png"; sourceTree = "<group>"; };
+		550A0F1D5AB57F5C85ED47D0 /* phone_material@dpi1x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "phone_material@dpi1x.png"; sourceTree = "<group>"; };
+		EDDDCCC788072514E58AC019 /* phone_material@dpi1_5x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "phone_material@dpi1_5x.png"; sourceTree = "<group>"; };
+		E7659466514B2044811625CC /* phone_material@dpi2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "phone_material@dpi2x.png"; sourceTree = "<group>"; };
+		E0E9FF949B58F7A470533D3D /* phone_material@dpi3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "phone_material@dpi3x.png"; sourceTree = "<group>"; };
+		A1C3C27A9DED90C089CFB217 /* phone_material@dpi4x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "phone_material@dpi4x.png"; sourceTree = "<group>"; };
+		E4E6B00C401E9DFF4C9C95A3 /* close@dpi1x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "close@dpi1x.png"; sourceTree = "<group>"; };
+		16B995AC0684A05EA29AD202 /* Material Design Blue 2_Break.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Material Design Blue 2_Break.png"; sourceTree = "<group>"; };
+		D510293E8C1814B2BD8CBD56 /* Material Design Blue 2_Break_Pict@dpi1x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Material Design Blue 2_Break_Pict@dpi1x.png"; sourceTree = "<group>"; };
+		3120C65E97DFC33BFA0743FF /* Material Design Blue 2_Edt@dpi1x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Material Design Blue 2_Edt@dpi1x.png"; sourceTree = "<group>"; };
+		1A8E51602BE8C0EF3C3E83E2 /* Material Design Blue 2_Rollover@dpi1x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Material Design Blue 2_Rollover@dpi1x.png"; sourceTree = "<group>"; };
+		E80FD340B446A3D72E2EE792 /* close@dpi1_5x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "close@dpi1_5x.png"; sourceTree = "<group>"; };
+		E7732AF785D09FD9AB183906 /* close@dpi2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "close@dpi2x.png"; sourceTree = "<group>"; };
+		9182DE4078F395544B9F2B91 /* close@dpi3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "close@dpi3x.png"; sourceTree = "<group>"; };
+		FE2D0B4BBFF96F40B95B9F33 /* close@dpi4x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "close@dpi4x.png"; sourceTree = "<group>"; };
+		E6BF535EF293AE2F83A5D4B0 /* Material Design Blue 2_Break_Pict@dpi1_5x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Material Design Blue 2_Break_Pict@dpi1_5x.png"; sourceTree = "<group>"; };
+		EC758CB33EC169C6D7A275E0 /* Material Design Blue 2_Break_Pict@dpi2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Material Design Blue 2_Break_Pict@dpi2x.png"; sourceTree = "<group>"; };
+		3022C8A49E3D05F801D552D0 /* Material Design Blue 2_Break_Pict@dpi3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Material Design Blue 2_Break_Pict@dpi3x.png"; sourceTree = "<group>"; };
+		639467AEB82C58AF1E7F13C8 /* Material Design Blue 2_Break_Pict@dpi4x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Material Design Blue 2_Break_Pict@dpi4x.png"; sourceTree = "<group>"; };
+		FF49D31121A062122F620990 /* Material Design Blue 2_Edt@dpi1_5x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Material Design Blue 2_Edt@dpi1_5x.png"; sourceTree = "<group>"; };
+		E2A4185208699BF515579786 /* Material Design Blue 2_Edt@dpi2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Material Design Blue 2_Edt@dpi2x.png"; sourceTree = "<group>"; };
+		A7C97A0C3CB02139B5154466 /* Material Design Blue 2_Edt@dpi3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Material Design Blue 2_Edt@dpi3x.png"; sourceTree = "<group>"; };
+		55BCDF063B6750973BF66ADD /* Material Design Blue 2_Edt@dpi4x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Material Design Blue 2_Edt@dpi4x.png"; sourceTree = "<group>"; };
+		290C170BDDF0C3C8A36EAE70 /* Material Design Blue 2_Rollover@dpi1_5x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Material Design Blue 2_Rollover@dpi1_5x.png"; sourceTree = "<group>"; };
+		62C10770B877FB234C9623C6 /* Material Design Blue 2_Rollover@dpi2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Material Design Blue 2_Rollover@dpi2x.png"; sourceTree = "<group>"; };
+		8D8288EBABD0B2DE1504A490 /* Material Design Blue 2_Rollover@dpi3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Material Design Blue 2_Rollover@dpi3x.png"; sourceTree = "<group>"; };
+		7A9B29CFFA81FF6DFDDA669F /* Material Design Blue 2_Rollover@dpi4x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Material Design Blue 2_Rollover@dpi4x.png"; sourceTree = "<group>"; };
+		63F5DDF9302526D5BED197E9 /* ADD@dpi1x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ADD@dpi1x.png"; sourceTree = "<group>"; };
+		F5D8A7940518EBE1B6D41F1F /* EDIT@dpi1x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "EDIT@dpi1x.png"; sourceTree = "<group>"; };
+		DA977D0E9F2905CAC1B140D3 /* ADD@dpi1_5x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ADD@dpi1_5x.png"; sourceTree = "<group>"; };
+		D73F38B7C1F2F0CC97E0E23B /* ADD@dpi2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ADD@dpi2x.png"; sourceTree = "<group>"; };
+		2E39378330357706AE08DDE9 /* ADD@dpi3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ADD@dpi3x.png"; sourceTree = "<group>"; };
+		E1094BCB05A4AD33AEE66943 /* ADD@dpi4x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ADD@dpi4x.png"; sourceTree = "<group>"; };
+		11DE7C4141F1869A1712B766 /* EDIT@dpi1_5x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "EDIT@dpi1_5x.png"; sourceTree = "<group>"; };
+		C4348DB700C13638692CAE61 /* EDIT@dpi2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "EDIT@dpi2x.png"; sourceTree = "<group>"; };
+		CD0631A5E62590BFE52DEB4D /* EDIT@dpi3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "EDIT@dpi3x.png"; sourceTree = "<group>"; };
+		BB4A883071E923BB01AB645C /* EDIT@dpi4x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "EDIT@dpi4x.png"; sourceTree = "<group>"; };
+		4F6AF0859544B2B4397F01B1 /* WMFAA */ = {isa = PBXFileReference; lastKnownFileType = folder; path = WMFAA; sourceTree = "<group>"; };
+		8DAB1A668DB90912EFD6DA90 /* button.gif */ = {isa = PBXFileReference; lastKnownFileType = file; path = button.gif; sourceTree = "<group>"; };
+		FE107707CD6C2C8364D8279B /* UI */ = {isa = PBXFileReference; lastKnownFileType = folder; path = UI; sourceTree = "<group>"; };
+		3F6804ADDB0D820773F7CDF3 /* DN MOBILE LITE.wil */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DN MOBILE LITE.wil"; sourceTree = "<group>"; };
+		036EABFBFCC25570AE2CC0A6 /* WDInfo.plist */ = {isa = PBXFileReference; lastKnownFileType = file; path = WDInfo.plist; sourceTree = "<group>"; };
+		15932C3108054E60C5E161AB /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = file; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		2B7E0B54EEAD0FD09C64829B /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
+		F653D8E60B843F7E1BF78DCF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		5CB453B50DC413EEC804F641 /* DN MOBILE LITE.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "DN MOBILE LITE.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		5A4B756E6DB6728B8D19FC72 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4F77FD1F8DAE862743B4962E /* AudioToolbox.framework in Frameworks */,
+				AE09CA8D49F8BDD35837449F /* AVFoundation.framework in Frameworks */,
+				33E3A465827CE4EB2EEDF339 /* MediaPlayer.framework in Frameworks */,
+				B7631FAEC3EC1FBF3A22E1EB /* QuartzCore.framework in Frameworks */,
+				807EE1F464F4AAA05A6E3ADD /* CoreFoundation.framework in Frameworks */,
+				4EE2BD598614DAFFCF177A5C /* MapKit.framework in Frameworks */,
+				04A402FC942671477DE6C4E9 /* WebKit.framework in Frameworks */,
+				9975273D9E9BFFA413F42E5D /* CoreMedia.framework in Frameworks */,
+				BCFC608552208675860E76C1 /* CoreVideo.framework in Frameworks */,
+				0065D25163C1579A66D58186 /* AVKit.framework in Frameworks */,
+				49C1AC606C227183B2479DDF /* MessageUI.framework in Frameworks */,
+				D184AEE068FA35FD1B57CE6A /* Contacts.framework in Frameworks */,
+				701947FC4255A37569E2B00C /* ContactsUI.framework in Frameworks */,
+				D9A2B15AB2E396A2BA780F96 /* SystemConfiguration.framework in Frameworks */,
+				0855673F0C0CCE53C706BA03 /* EventKit.framework in Frameworks */,
+				FAAF19C4E244F805F9384B03 /* EventKitUI.framework in Frameworks */,
+				3ACC2AC2B112945E0592A264 /* CoreBluetooth.framework in Frameworks */,
+				5CEDD9021DDF77A9AEA75CD5 /* PDFKit.framework in Frameworks */,
+				7444840D036AF90A6EF85D00 /* Accounts.framework in Frameworks */,
+				CFDA80600DFB73825BDD4C9E /* Social.framework in Frameworks */,
+				5DD2C83FFFC79C3999A15147 /* SafariServices.framework in Frameworks */,
+				2B8B6D78B0C475561F2635F8 /* CoreImage.framework in Frameworks */,
+				55037BBE2A4AD56DBA15B184 /* CoreGraphics.framework in Frameworks */,
+				C2C7A044334AAC949D6A2177 /* Foundation.framework in Frameworks */,
+				221017A4DA564BAACAE12D07 /* UIKit.framework in Frameworks */,
+				FA2EC3425A829E6D6DC3EEBF /* ImageIO.framework in Frameworks */,
+				ADA93DBE1A209769B7DA594C /* CoreServices.framework in Frameworks */,
+				9784271080E6A398E68430F3 /* CoreText.framework in Frameworks */,
+				FB2DF8B4CA99491EC1E1980A /* Security.framework in Frameworks */,
+				7C4C7BC4646DE687E2084326 /* CoreLocation.framework in Frameworks */,
+				15051BC70B061B0D21AB05FF /* CoreMotion.framework in Frameworks */,
+				C42CDF197694F5A426A6369A /* CoreTelephony.framework in Frameworks */,
+				FA4503B69BFD215D45CE4FC3 /* LocalAuthentication.framework in Frameworks */,
+				0099B0EC990A8674DE315401 /* VisionKit.framework in Frameworks */,
+				9AAFA8BD840E13AAF69BAD5E /* QuickLook.framework in Frameworks */,
+				BD10E16F4B4DFEB314081C2E /* libiconv.tbd in Frameworks */,
+				539E8398420D8AE3452995E0 /* UniformTypeIdentifiers.framework in Frameworks */,
+				C671A6AFE3C1A416FEFA81AE /* libwd310vm.xcframework in Frameworks */,
+				FF25D6B928B4CBB2D74C9F97 /* libwd310obj.xcframework in Frameworks */,
+				064EF04D199F5FB5001C3C21 /* libwd310mat.xcframework in Frameworks */,
+				1004A707A42DA7E2BA5B4136 /* libwd310xml.xcframework in Frameworks */,
+				1D120E3646AE15AEAFA4314C /* libwd310rtf.xcframework in Frameworks */,
+				59F47A5FFBE3A12C599FF2C6 /* libwd310hf.xcframework in Frameworks */,
+				358573B2E635EDE2F547FBF8 /* libwd310std.xcframework in Frameworks */,
+				55A52394CDFDE4BAAA54FEFE /* libwd310prn.xcframework in Frameworks */,
+				FC8E26624500C6D883A8F087 /* libwd310com.xcframework in Frameworks */,
+				BAE3AA9520DE9AD167AB5EB9 /* libwd310cpl.xcframework in Frameworks */,
+				B7A9A7B5690EAFDFB6D32DA3 /* libwd310sql.xcframework in Frameworks */,
+				B3AB58A554CADCE946C7C1B1 /* libwd310html.xcframework in Frameworks */,
+				B188DED0DEC41DD47582A3B7 /* libwd310pdf.xcframework in Frameworks */,
+				36BA23DF2A14AD33B93A1B82 /* libwd310zip.xcframework in Frameworks */,
+				67D84A4393BCBA2CB11D63D7 /* libwd310xls.xcframework in Frameworks */,
+				EB49EA02FAAD8EB7BF553963 /* libwd310uni.xcframework in Frameworks */,
+				2FC68377C2A17CD8234EF230 /* libwd310ggl.xcframework in Frameworks */,
+				8B54DF57C23053A1AF60B3A8 /* libwd310pnt.xcframework in Frameworks */,
+				4691BB413FC6C0247E11F4A0 /* libwd310core.xcframework in Frameworks */,
+				ECCAD18D3458827B725E0EC1 /* libwd310device.xcframework in Frameworks */,
+				A7266357498645BA700A74CF /* libwd310mdl.xcframework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		9B89865594C619AD3792B656 = {
+			isa = PBXGroup;
+			children = (
+				CBAD37EFD74BAEC5178764C1 /* DN MOBILE LITE */,
+				26D993DE775E75FC2A8D3E5F /* Frameworks */,
+				67827246E100C3ABC874470B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CBAD37EFD74BAEC5178764C1 /* DN MOBILE LITE */ = {
+			isa = PBXGroup;
+			children = (
+				DB4C8465A831993DC4462CA5 /* main.m */,
+				CE617C0BCE91E1D88B12A14F /* WDAppDelegate.h */,
+				2FA1395EFBE5007A20BAE3DA /* DN MOBILE LITE-Bridging-Header.h */,
+				2E1D0EF246BE4E737DD82632 /* WDSwift.swift */,
+				D5885F0A0F985AC1242B2FA2 /* WDAppDelegate.mm */,
+				C02C1ECCC9AB71195A90526E /* Info.plist */,
+				7235F15BA30A0CD1D2E8F030 /* DN MOBILE LITE.entitlements */,
+				26F55FD2318DEFCB0C8912A2 /* iOS_looper_delete_button.png */,
+				96EB0CE5E1A3972D66D45863 /* Fonts */,
+				C82A68E32BA60CCD37E951BA /* A@dpi1x.png */,
+				0BD79A48D55951763C977869 /* BlackStellar_Radio@dpi1x.png */,
+				B2F01EEF34C9F1CCE34B8548 /* DN-MOBILE-ICO_SFONDOW.png */,
+				4BD4746790DC4325A75E98CF /* Templates */,
+				D843882717B07FC53ED25F1A /* A@dpi1_5x.png */,
+				7D38B17F57B94229EAF4B4CD /* A@dpi2x.png */,
+				A27AE04D7873A7F9B3CC9BF0 /* A@dpi3x.png */,
+				9DE519AE91220AAAE3D4306A /* A@dpi4x.png */,
+				68E9A5D8EDD9AC6EE0279E03 /* BlackStellar_Radio@dpi1_5x.png */,
+				223A7EE847EAAA181EB48831 /* BlackStellar_Radio@dpi2x.png */,
+				FAD1EE80561994BDE479F69E /* BlackStellar_Radio@dpi3x.png */,
+				51DB1F6D4C5E95E63AA44183 /* BlackStellar_Radio@dpi4x.png */,
+				2CEB5DC8B9694A4887064EF0 /* DNMOBILELITEW.png */,
+				7A6E8C5FD72930B3A0D13FAE /* double-arrows_left.png */,
+				D995FA5077A67C23D206F6D1 /* double-arrows_right.png */,
+				EF9F9BEBA420FD13F697D650 /* INFO@dpi1x.png */,
+				C5B38F35812EE80FEA20E81F /* INFO@dpi1_5x.png */,
+				F2730EB07C0DEF13532E0E65 /* INFO@dpi2x.png */,
+				16F2F1FFE5726CE3222281BF /* INFO@dpi3x.png */,
+				66CCE3CB116AD849A48C4431 /* INFO@dpi4x.png */,
+				0B4A5281F964ACD9091D5ADB /* BlackStellar_Edt@dpi1x.png */,
+				C51353A30AEA2A903E695B6A /* BlackStellar_Edt@dpi1_5x.png */,
+				D55BDDB7A92257E4F0A3EC28 /* BlackStellar_Edt@dpi2x.png */,
+				E3A69B8DAC5683C200288B05 /* BlackStellar_Edt@dpi3x.png */,
+				1849183692EFE84B5F7A551B /* BlackStellar_Edt@dpi4x.png */,
+				7E5EDA0BFE93F07FB66080BD /* SEARCH@dpi1x.png */,
+				DE9C3D688CB16385B55F842B /* SEARCH@dpi1_5x.png */,
+				495C52FB9772263A87B44FCE /* SEARCH@dpi2x.png */,
+				6814F462E0CC9B5D95A035A5 /* SEARCH@dpi3x.png */,
+				7DD3BC457755F18ACF179267 /* SEARCH@dpi4x.png */,
+				7321C93233798E813D398B9B /* BlackStellar_Btn_Std@dpi1x.png */,
+				AFA71D96F734E107C43AC316 /* LOCK@dpi1x.png */,
+				844D8F7EF6C0C108ED62CA7C /* BlackStellar_Btn_Std@dpi1_5x.png */,
+				C909E057A7A2DD4B83044537 /* BlackStellar_Btn_Std@dpi2x.png */,
+				43DD4D449441BAC3CC180163 /* BlackStellar_Btn_Std@dpi3x.png */,
+				2C8A90841B3D93715ACB81B7 /* BlackStellar_Btn_Std@dpi4x.png */,
+				5DD9D9C7BC7349DB35D8C9C8 /* LOCK@dpi1_5x.png */,
+				255FC2C7FADC7594578F2196 /* LOCK@dpi2x.png */,
+				DEB540985389580E8E66FFD1 /* LOCK@dpi3x.png */,
+				3F999E58FFE15571750F3FE0 /* LOCK@dpi4x.png */,
+				550A0F1D5AB57F5C85ED47D0 /* phone_material@dpi1x.png */,
+				EDDDCCC788072514E58AC019 /* phone_material@dpi1_5x.png */,
+				E7659466514B2044811625CC /* phone_material@dpi2x.png */,
+				E0E9FF949B58F7A470533D3D /* phone_material@dpi3x.png */,
+				A1C3C27A9DED90C089CFB217 /* phone_material@dpi4x.png */,
+				E4E6B00C401E9DFF4C9C95A3 /* close@dpi1x.png */,
+				16B995AC0684A05EA29AD202 /* Material Design Blue 2_Break.png */,
+				D510293E8C1814B2BD8CBD56 /* Material Design Blue 2_Break_Pict@dpi1x.png */,
+				3120C65E97DFC33BFA0743FF /* Material Design Blue 2_Edt@dpi1x.png */,
+				1A8E51602BE8C0EF3C3E83E2 /* Material Design Blue 2_Rollover@dpi1x.png */,
+				E80FD340B446A3D72E2EE792 /* close@dpi1_5x.png */,
+				E7732AF785D09FD9AB183906 /* close@dpi2x.png */,
+				9182DE4078F395544B9F2B91 /* close@dpi3x.png */,
+				FE2D0B4BBFF96F40B95B9F33 /* close@dpi4x.png */,
+				E6BF535EF293AE2F83A5D4B0 /* Material Design Blue 2_Break_Pict@dpi1_5x.png */,
+				EC758CB33EC169C6D7A275E0 /* Material Design Blue 2_Break_Pict@dpi2x.png */,
+				3022C8A49E3D05F801D552D0 /* Material Design Blue 2_Break_Pict@dpi3x.png */,
+				639467AEB82C58AF1E7F13C8 /* Material Design Blue 2_Break_Pict@dpi4x.png */,
+				FF49D31121A062122F620990 /* Material Design Blue 2_Edt@dpi1_5x.png */,
+				E2A4185208699BF515579786 /* Material Design Blue 2_Edt@dpi2x.png */,
+				A7C97A0C3CB02139B5154466 /* Material Design Blue 2_Edt@dpi3x.png */,
+				55BCDF063B6750973BF66ADD /* Material Design Blue 2_Edt@dpi4x.png */,
+				290C170BDDF0C3C8A36EAE70 /* Material Design Blue 2_Rollover@dpi1_5x.png */,
+				62C10770B877FB234C9623C6 /* Material Design Blue 2_Rollover@dpi2x.png */,
+				8D8288EBABD0B2DE1504A490 /* Material Design Blue 2_Rollover@dpi3x.png */,
+				7A9B29CFFA81FF6DFDDA669F /* Material Design Blue 2_Rollover@dpi4x.png */,
+				63F5DDF9302526D5BED197E9 /* ADD@dpi1x.png */,
+				F5D8A7940518EBE1B6D41F1F /* EDIT@dpi1x.png */,
+				DA977D0E9F2905CAC1B140D3 /* ADD@dpi1_5x.png */,
+				D73F38B7C1F2F0CC97E0E23B /* ADD@dpi2x.png */,
+				2E39378330357706AE08DDE9 /* ADD@dpi3x.png */,
+				E1094BCB05A4AD33AEE66943 /* ADD@dpi4x.png */,
+				11DE7C4141F1869A1712B766 /* EDIT@dpi1_5x.png */,
+				C4348DB700C13638692CAE61 /* EDIT@dpi2x.png */,
+				CD0631A5E62590BFE52DEB4D /* EDIT@dpi3x.png */,
+				BB4A883071E923BB01AB645C /* EDIT@dpi4x.png */,
+				4F6AF0859544B2B4397F01B1 /* WMFAA */,
+				8DAB1A668DB90912EFD6DA90 /* button.gif */,
+				FE107707CD6C2C8364D8279B /* UI */,
+				3F6804ADDB0D820773F7CDF3 /* DN MOBILE LITE.wil */,
+				036EABFBFCC25570AE2CC0A6 /* WDInfo.plist */,
+				15932C3108054E60C5E161AB /* PrivacyInfo.xcprivacy */,
+				2B7E0B54EEAD0FD09C64829B /* Images.xcassets */,
+				F653D8E60B843F7E1BF78DCF /* LaunchScreen.storyboard */,
+			);
+			path = "DN MOBILE LITE";
+			name = "DN MOBILE LITE";
+			sourceTree = "<group>";
+		};
+		26D993DE775E75FC2A8D3E5F /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				4CFDA1C099E55DBFC834E56F /* AudioToolbox.framework */,
+				0943E53F59D10D7B99802DF9 /* AVFoundation.framework */,
+				D442566AFD2AE8985EF8EB9F /* MediaPlayer.framework */,
+				12434D9393E1C40A27834D95 /* QuartzCore.framework */,
+				37F531AA6BF8597843377B82 /* CoreFoundation.framework */,
+				B247A454D047B6E2800D909B /* MapKit.framework */,
+				E35A0FCD92E2A32387DD6501 /* WebKit.framework */,
+				9AED8EF287C0F30D3A4FD0C8 /* CoreMedia.framework */,
+				CE08B71D59DD4161DD550EFC /* CoreVideo.framework */,
+				7AE50F5A51DA5D967CD57BDE /* AVKit.framework */,
+				3ED2663BA0FBA83DD91D9C38 /* MessageUI.framework */,
+				8A1D9FD3E88D6EEFD6BD86CA /* Contacts.framework */,
+				A4BAF4704391C1082DE9710D /* ContactsUI.framework */,
+				ACB42B3CFDC832C6BE8FF1D0 /* SystemConfiguration.framework */,
+				281A85CECFC35CEF3492BDDE /* EventKit.framework */,
+				104EE88F0D843F6E4A4EBB81 /* EventKitUI.framework */,
+				12E087979870BF08E2890D8B /* CoreBluetooth.framework */,
+				3326B3BA15B144BF13AE71CE /* PDFKit.framework */,
+				792F789735B41EC17846287E /* Accounts.framework */,
+				E6EE861B00FBDB6695E6F0CD /* Social.framework */,
+				9D98C6A54E890ECF20C41184 /* SafariServices.framework */,
+				971296D3F5AEE0CFD255EC27 /* CoreImage.framework */,
+				710773194BF790C7C7C69306 /* CoreGraphics.framework */,
+				C60840084848B0BF4526E2AC /* Foundation.framework */,
+				02B48EE49B51F667C66F9818 /* UIKit.framework */,
+				E2B3B0DD55D446D92E729FE8 /* ImageIO.framework */,
+				EF27ABF2322C8016CC3AAF08 /* CoreServices.framework */,
+				8ACFA846266EEF34CBFD7405 /* CoreText.framework */,
+				5BF57CC07A75A19C2BD9A42C /* Security.framework */,
+				74BB3DD9B27B8071B7233088 /* CoreLocation.framework */,
+				4EBBA2B15959064B6A903255 /* CoreMotion.framework */,
+				940F9D3BCEBC801CBC335D45 /* CoreTelephony.framework */,
+				D3AC5A7A8C0E3D0A7BEFDAFE /* LocalAuthentication.framework */,
+				4C68B0E13D99EED5E1BDCA7C /* VisionKit.framework */,
+				548DCBD7414A4629043C6995 /* QuickLook.framework */,
+				AB7825E9AE6C766BFA331C83 /* libiconv.tbd */,
+				360759600AB289E0054108C7 /* UniformTypeIdentifiers.framework */,
+				8599F4196EA32DB8D5FC2375 /* libwd310vm.xcframework */,
+				C4DF6C43A0B9C2C9EB176F1A /* libwd310obj.xcframework */,
+				939FFA758832254EE424A046 /* libwd310mat.xcframework */,
+				1BEF1894F88DF2DA18924612 /* libwd310xml.xcframework */,
+				288AFA5F958E18DF4FF01D66 /* libwd310rtf.xcframework */,
+				633EA50C7CDBD9D7B2848D9A /* libwd310hf.xcframework */,
+				EA046DCE0229D02015C487FF /* libwd310std.xcframework */,
+				C051E35EEF810DB74EA69978 /* libwd310prn.xcframework */,
+				99638CD8FFE00F57FDD9C6D4 /* libwd310com.xcframework */,
+				6827A10DACDFDDE331703A6C /* libwd310cpl.xcframework */,
+				013C028C6C2B44B8EB3F148A /* libwd310sql.xcframework */,
+				0942286CC70323E057611A21 /* libwd310html.xcframework */,
+				1E9537FFD9E4976F14AE0BAC /* libwd310pdf.xcframework */,
+				73B211A8F88EF40B7E3914B6 /* libwd310zip.xcframework */,
+				6CA70AEE732F70A7196D8951 /* libwd310xls.xcframework */,
+				4A0652DA10DB9F7D66969276 /* libwd310uni.xcframework */,
+				C132500B385EFF5A61677805 /* libwd310ggl.xcframework */,
+				78BECEBD321A388FC6650908 /* libwd310pnt.xcframework */,
+				611E2DC9D35F51D549B9F890 /* libwd310core.xcframework */,
+				437DFB4479DBBC98104CE2F6 /* libwd310device.xcframework */,
+				EB0D282B0F2E6DB5D3A2BF1A /* libwd310mdl.xcframework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		67827246E100C3ABC874470B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5CB453B50DC413EEC804F641 /* DN MOBILE LITE.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6AFEEC1259F4ADBDF8BD3DDC /* DN MOBILE LITE */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4511B9A74A024CF58ACCFD53 /* Build configuration list for PBXNativeTarget "DN MOBILE LITE" */;
+			buildPhases = (
+				298D6D63651612A6E8B3481D /* Resources */,
+				C341ECF03A279A13492C566C /* Sources */,
+				5A4B756E6DB6728B8D19FC72 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "DN MOBILE LITE";
+			productName = "DN MOBILE LITE";
+			productReference = 5CB453B50DC413EEC804F641 /* DN MOBILE LITE.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5806D2B1408FF4948835AD18 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1100;
+			};
+			buildConfigurationList = 2FBA855EF7BEFB62021E9604 /* Build configuration list for PBXProject "DN MOBILE LITE" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 1;
+			knownRegions = (
+				Base,
+				"it-IT",
+				"en-GB",
+			);
+			mainGroup = 9B89865594C619AD3792B656;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6AFEEC1259F4ADBDF8BD3DDC /* DN MOBILE LITE */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		298D6D63651612A6E8B3481D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A9A0307E028D63F5E55F0112 /* iOS_looper_delete_button.png in Resources */,
+				984A036CCB5BDE65CB534F8C /* Fonts in Resources */,
+				7A8E420CFDA6E0BC8D6B633D /* A@dpi1x.png in Resources */,
+				387DD9F472A41FA3809F1CBB /* BlackStellar_Radio@dpi1x.png in Resources */,
+				1EF354FCE1F9BDD505664F7B /* DN-MOBILE-ICO_SFONDOW.png in Resources */,
+				249384248AF84F0DC5C59CE7 /* Templates in Resources */,
+				1DA29A7C3F8843AAD85E5177 /* A@dpi1_5x.png in Resources */,
+				BEA6178ECB09E934773BADCF /* A@dpi2x.png in Resources */,
+				2349F9DAA5E9F02487E8984B /* A@dpi3x.png in Resources */,
+				AA68C609D572083DF828CAA9 /* A@dpi4x.png in Resources */,
+				7C062BC239E6AB12DBDDC317 /* BlackStellar_Radio@dpi1_5x.png in Resources */,
+				BD15F1BD1A293DE766124C58 /* BlackStellar_Radio@dpi2x.png in Resources */,
+				78BEE5DC6DB210DC80E3DE4D /* BlackStellar_Radio@dpi3x.png in Resources */,
+				C1FCA76F32F487E8BDA7D93B /* BlackStellar_Radio@dpi4x.png in Resources */,
+				4DA936DBD9F8DE5A81E67F9D /* DNMOBILELITEW.png in Resources */,
+				FB958CDA8330497374284349 /* double-arrows_left.png in Resources */,
+				F22C1BA4AA6A1A4FA201F4E0 /* double-arrows_right.png in Resources */,
+				2D887FA14AC1767EC1043A1D /* INFO@dpi1x.png in Resources */,
+				1A34CBB985F9DA420600B9A2 /* INFO@dpi1_5x.png in Resources */,
+				487583F753589CB7225E7048 /* INFO@dpi2x.png in Resources */,
+				4AA985AE1EB5C301042FF56E /* INFO@dpi3x.png in Resources */,
+				CCEDE82944D1D0C92AFA6AC1 /* INFO@dpi4x.png in Resources */,
+				D81F899BC303A6314D7B31E1 /* BlackStellar_Edt@dpi1x.png in Resources */,
+				2FF10E330A5D5CC60AAF7947 /* BlackStellar_Edt@dpi1_5x.png in Resources */,
+				222B2FA5A2B845E9E4100A56 /* BlackStellar_Edt@dpi2x.png in Resources */,
+				BD2B33CFC6778491871035D4 /* BlackStellar_Edt@dpi3x.png in Resources */,
+				38CAB5A5365533202F7EFBC3 /* BlackStellar_Edt@dpi4x.png in Resources */,
+				2D166D07A25B809182FFC997 /* SEARCH@dpi1x.png in Resources */,
+				57E544BB4FDF522C94914F20 /* SEARCH@dpi1_5x.png in Resources */,
+				B07D4D298F84ACECDB8B6139 /* SEARCH@dpi2x.png in Resources */,
+				31A977CF4ACF2E6DB38C443A /* SEARCH@dpi3x.png in Resources */,
+				7A810261DB1F7A2E086F6B11 /* SEARCH@dpi4x.png in Resources */,
+				2FA3A1DB7DFCA964F1C661EA /* BlackStellar_Btn_Std@dpi1x.png in Resources */,
+				620098ABA36144A8435A12D8 /* LOCK@dpi1x.png in Resources */,
+				F7B5095FFF0CC206C5B885EE /* BlackStellar_Btn_Std@dpi1_5x.png in Resources */,
+				D9EF757CA3D7A33E272308E5 /* BlackStellar_Btn_Std@dpi2x.png in Resources */,
+				544ACC77E2B900A78921F402 /* BlackStellar_Btn_Std@dpi3x.png in Resources */,
+				CCE1B139694083ABFC8BF441 /* BlackStellar_Btn_Std@dpi4x.png in Resources */,
+				0735C71B146BF45D2AE88A39 /* LOCK@dpi1_5x.png in Resources */,
+				C8B48155BC11DF00432A785D /* LOCK@dpi2x.png in Resources */,
+				2762751646229A8B5165BBE1 /* LOCK@dpi3x.png in Resources */,
+				1FB2E51BFD621C522C45968F /* LOCK@dpi4x.png in Resources */,
+				394C665EB740F71B43647F09 /* phone_material@dpi1x.png in Resources */,
+				23AACF57DABB63AC7FA8A93F /* phone_material@dpi1_5x.png in Resources */,
+				27502E6D8F72217CC6E2C022 /* phone_material@dpi2x.png in Resources */,
+				FE162CFE35964E90B187F884 /* phone_material@dpi3x.png in Resources */,
+				285972DE46F985B0B253886F /* phone_material@dpi4x.png in Resources */,
+				7980D9A431D26838B83CBD24 /* close@dpi1x.png in Resources */,
+				689D23D59218B3DC2C52AD7B /* Material Design Blue 2_Break.png in Resources */,
+				6BB3126C02203D01E223BFC2 /* Material Design Blue 2_Break_Pict@dpi1x.png in Resources */,
+				DB39D2304F5FF56055B1B1EF /* Material Design Blue 2_Edt@dpi1x.png in Resources */,
+				537A5F32DC1AFC92014C54E8 /* Material Design Blue 2_Rollover@dpi1x.png in Resources */,
+				77CF8FDC4F67648DEB2F9E3B /* close@dpi1_5x.png in Resources */,
+				6B772F45DD8994082567A601 /* close@dpi2x.png in Resources */,
+				A3B01CC85227A80686003972 /* close@dpi3x.png in Resources */,
+				27C7A6D3F3A293A7E42B6622 /* close@dpi4x.png in Resources */,
+				81058BD06AB1299A6F9A691B /* Material Design Blue 2_Break_Pict@dpi1_5x.png in Resources */,
+				70305E36F7D9E375553DBC2C /* Material Design Blue 2_Break_Pict@dpi2x.png in Resources */,
+				AC755A66CBB3979BA213D930 /* Material Design Blue 2_Break_Pict@dpi3x.png in Resources */,
+				C236DD23BA578A17171E9619 /* Material Design Blue 2_Break_Pict@dpi4x.png in Resources */,
+				17B5AED588602E4B12A719DF /* Material Design Blue 2_Edt@dpi1_5x.png in Resources */,
+				974520DFB5001C23845B9502 /* Material Design Blue 2_Edt@dpi2x.png in Resources */,
+				9E7154B73D82FE6EA60E0D69 /* Material Design Blue 2_Edt@dpi3x.png in Resources */,
+				B7043D41DDB0B66B25BFC1B9 /* Material Design Blue 2_Edt@dpi4x.png in Resources */,
+				A749E89022807FF2995FAF21 /* Material Design Blue 2_Rollover@dpi1_5x.png in Resources */,
+				B1DD1EC6EA5ECF8AE215C52A /* Material Design Blue 2_Rollover@dpi2x.png in Resources */,
+				5D1F5EC3A3E6CC3264EDD42A /* Material Design Blue 2_Rollover@dpi3x.png in Resources */,
+				C1D22949C2DFEFC9073BAA21 /* Material Design Blue 2_Rollover@dpi4x.png in Resources */,
+				2557DBD9475BAC0F9739CDE4 /* ADD@dpi1x.png in Resources */,
+				A6F57324292107EED4AB03E6 /* EDIT@dpi1x.png in Resources */,
+				EE18FDC01AD7B02813CBFD98 /* ADD@dpi1_5x.png in Resources */,
+				AA1837C09201EC52330A0F3C /* ADD@dpi2x.png in Resources */,
+				04EAA73BAB66023D6026E240 /* ADD@dpi3x.png in Resources */,
+				8DC584F0210FDF0C145358EC /* ADD@dpi4x.png in Resources */,
+				DCC239A6BA8A801571246A1B /* EDIT@dpi1_5x.png in Resources */,
+				0550D0E039B78F3B093578A6 /* EDIT@dpi2x.png in Resources */,
+				F7136E4758BA1A65F7BF6C38 /* EDIT@dpi3x.png in Resources */,
+				6DDCFBC278F0DE8D6A3523BB /* EDIT@dpi4x.png in Resources */,
+				EDF732DE11D3D884A5533DD2 /* WMFAA in Resources */,
+				9C55808D9A3292E3C067B3AE /* button.gif in Resources */,
+				46B0B568051B18FFEC922D6C /* UI in Resources */,
+				06EBE88CDFF93E54C3C6FDA0 /* DN MOBILE LITE.wil in Resources */,
+				0688549D8FD9CF203DEFF756 /* WDInfo.plist in Resources */,
+				8B85E5F95EF2531AF627E227 /* PrivacyInfo.xcprivacy in Resources */,
+				341ADE67FB9A6A37199FF121 /* Images.xcassets in Resources */,
+				7F443E3EE5DE894F4CE2D972 /* LaunchScreen.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C341ECF03A279A13492C566C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8CA55219824FFFEEDB5EBFD6 /* main.m in Sources */,
+				C6271D6030DE964FED6E411D /* WDSwift.swift in Sources */,
+				C3A2F83C8DCBBDE5C28E4404 /* WDAppDelegate.mm in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		CFD635F61F893408D6FA46B1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				"ARCHS[sdk=iphoneos*]" = "$(ARCHS_STANDARD)";
+				"ARCHS[sdk=iphonesimulator*]" = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				ONLY_ACTIVE_ARCH = YES;
+				ENABLE_TESTABILITY = YES;
+				SDKROOT = iphoneos;
+				INFOPLIST_OUTPUT_FORMAT = "same-as-input";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				GCC_PREPROCESSOR_DEFINITIONS = DEBUG;
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+			};
+			name = Debug;
+		};
+		E11374981B5CFD546B31180A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				"ARCHS[sdk=iphoneos*]" = "$(ARCHS_STANDARD)";
+				"ARCHS[sdk=iphonesimulator*]" = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				SDKROOT = iphoneos;
+				INFOPLIST_OUTPUT_FORMAT = "same-as-input";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				OTHER_CFLAGS = "-DNS_BLOCK_ASSERTIONS=1";
+			};
+			name = Release;
+		};
+		A8C44C02AFA7802C0003E3EC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				LIBRARY_SEARCH_PATHS = "\"$(SRCROOT)/lib\"";
+				FRAMEWORK_SEARCH_PATHS = "\"$(SRCROOT)/lib\"";
+				HEADER_SEARCH_PATHS = "\"$(SRCROOT)/DN MOBILE LITE\"";
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				DEVELOPMENT_TEAM = V634NUJKK9;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = "DN MOBILE LITE/Info.plist";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				CODE_SIGN_ENTITLEMENTS = "DN MOBILE LITE/DN MOBILE LITE.entitlements";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.qsystem.dn-mobilelite";
+				GCC_PRECOMPILE_PREFIX_HEADER = NO;
+				GCC_PREFIX_HEADER = "";
+				WRAPPER_EXTENSION = app;
+				SWIFT_VERSION = 4.2;
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				SWIFT_MODULE_NAME = DN_MOBILE_LITE;
+				SWIFT_OBJC_BRIDGING_HEADER = "DN MOBILE LITE/DN MOBILE LITE-Bridging-Header.h";
+				COPY_PHASE_STRIP = NO;
+				GCC_DYNAMIC_NO_PIC = NO;
+				DEFINES_MODULES = YES;
+			};
+			name = Debug;
+		};
+		9554747C1072D548F1CB90E3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				LIBRARY_SEARCH_PATHS = "\"$(SRCROOT)/lib\"";
+				FRAMEWORK_SEARCH_PATHS = "\"$(SRCROOT)/lib\"";
+				HEADER_SEARCH_PATHS = "\"$(SRCROOT)/DN MOBILE LITE\"";
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				DEVELOPMENT_TEAM = V634NUJKK9;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = "DN MOBILE LITE/Info.plist";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				CODE_SIGN_ENTITLEMENTS = "DN MOBILE LITE/DN MOBILE LITE.entitlements";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.qsystem.dn-mobilelite";
+				GCC_PRECOMPILE_PREFIX_HEADER = NO;
+				GCC_PREFIX_HEADER = "";
+				WRAPPER_EXTENSION = app;
+				SWIFT_VERSION = 4.2;
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				SWIFT_MODULE_NAME = DN_MOBILE_LITE;
+				SWIFT_OBJC_BRIDGING_HEADER = "DN MOBILE LITE/DN MOBILE LITE-Bridging-Header.h";
+				COPY_PHASE_STRIP = YES;
+				VALIDATE_PRODUCT = YES;
+				DEFINES_MODULES = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2FBA855EF7BEFB62021E9604 /* Build configuration list for PBXProject "DN MOBILE LITE" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CFD635F61F893408D6FA46B1 /* Debug */,
+				E11374981B5CFD546B31180A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4511B9A74A024CF58ACCFD53 /* Build configuration list for PBXNativeTarget "DN MOBILE LITE" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A8C44C02AFA7802C0003E3EC /* Debug */,
+				9554747C1072D548F1CB90E3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5806D2B1408FF4948835AD18 /* Project object */;
+}

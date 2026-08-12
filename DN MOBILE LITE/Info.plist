@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd"?>
+<plist version="1.0">
+  <dict>
+    <key>CFBundleExecutable</key>
+    <string>${EXECUTABLE_NAME}</string>
+    <key>CFBundleIdentifier</key>
+    <string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>${PRODUCT_NAME}</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleSignature</key>
+    <string>????</string>
+    <key>LSRequiresIPhoneOS</key>
+    <true/>
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+      <string>UIInterfaceOrientationPortrait</string>
+      <string>UIInterfaceOrientationLandscapeLeft</string>
+      <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+    <key>UISupportedInterfaceOrientations~ipad</key>
+    <array>
+      <string>UIInterfaceOrientationPortrait</string>
+      <string>UIInterfaceOrientationPortraitUpsideDown</string>
+      <string>UIInterfaceOrientationLandscapeLeft</string>
+      <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+    <key>UIApplicationSceneManifest</key>
+    <dict>
+      <key>UIApplicationSupportsMultipleScenes</key>
+      <false/>
+      <key>UISceneConfigurations</key>
+      <dict>
+        <key>UIWindowSceneSessionRoleApplication</key>
+        <array>
+          <dict>
+            <key>UISceneConfigurationName</key>
+            <string>Default Configuration</string>
+            <key>UISceneDelegateClassName</key>
+            <string>WDWindowSceneDelegate</string>
+          </dict>
+        </array>
+      </dict>
+    </dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>it_IT</string>
+    <key>CFBundleLocalizations</key>
+    <array>
+      <string>it</string>
+      <string>en-GB</string>
+    </array>
+    <key>UIFileSharingEnabled</key>
+    <true/>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0.37</string>
+    <key>CFBundleVersion</key>
+    <string>1.0.37.0</string>
+    <key>NSHumanReadableCopyright</key>
+    <string>Qsystem di Vivaldini Nevio &amp; C. S.a.s. ©2024</string>
+    <key>CFBundleDisplayName</key>
+    <string>DN MOBILE LITE</string>
+    <key>UIRequiresFullScreen</key>
+    <true/>
+    <key>UIStatusBarStyle</key>
+    <string>UIStatusBarStyleLightContent</string>
+    <key>UIUserInterfaceStyle</key>
+    <string>Light</string>
+    <key>NSBluetoothAlwaysUsageDescription</key>
+    <string>L'app utilizza il Bluetooth per comunicare con dispositivi esterni.</string>
+    <key>NSCalendarsUsageDescription</key>
+    <string>E' richiesto per poter filtrare le date dei rapportini e selezionare la data del nuovo rapportino</string>
+    <key>NSCameraUsageDescription</key>
+    <string>L'app utilizza la fotocamera per acquisire immagini durante gli interventi tecnici.</string>
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>L'app utilizza la posizione per associare gli interventi alla località.</string>
+    <key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+    <string>L'app utilizza la posizione per associare gli interventi alla località.</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>L'app utilizza il microfono per registrare note vocali.</string>
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>E' richiesto per poter accedere ai file e caricare il logo aziendale</string>
+    <key>NSPhotoLibraryAddUsageDescription</key>
+    <string>L'app salva immagini generate durante l'utilizzo.</string>
+    <key>UIAppFonts</key>
+    <array>
+      <string>Fonts/Archivo.ttf</string>
+    </array>
+    <key>UILaunchStoryboardName</key>
+    <string>LaunchScreen</string>
+  </dict>
+</plist>
